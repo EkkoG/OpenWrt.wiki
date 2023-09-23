@@ -15,7 +15,24 @@ ROOT_PASSWORD=123456
 # 禁用推荐的 IPv6 配置 https://t.me/ctcgfw_openwrt_discuss/1025497
 DISABLE_PREFFER_IPV6=1
 ```
+### 内置软件列表
 
+- <https://github.com/vernesong/OpenClash>
+- <https://github.com/MetaCubeX/Clash.Meta>
+- <https://github.com/jerrykuku/luci-theme-argon>
+
+
+## 自定义
+
+OpenWrt 在首次启动时，会执行 `/etc/uci-defaults/` 目录下的所有脚本，因此您可以通过在该目录下添加脚本，来实现自定义功能。
+
+自定义功能举例：
+
+- 设置默认密码
+- 添加信任 SSH 公钥
+- 添加 uci 脚本，实现自定义功能
+
+示例：https://github.com/EkkoG/OpenWrt/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8A%9F%E8%83%BD%E4%B8%BE%E4%BE%8B
 ### 版本支持情况
 支持 [OpenWrt](https://openwrt.org/) 和 [ImmortalWrt](https://github.com/immortalwrt/immortalwrt) 所有版本 
 
