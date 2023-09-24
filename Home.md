@@ -4,8 +4,10 @@
 ```bash
 # 设置 LAN 口 IP, 不配置则使用默认值 192.168.3.1
 LAN_IP=192.168.3.1
-# 默认代理客户端, 可选值: openclash, passwall
+# 默认代理客户端，只能有一个, 可选值: openclash, passwall，daed
 PROXY_CLIENT=openclash
+# 额外安装的代理客户端，可选值同 PROXY_CLIENT，可以有多个
+EXTRA_PROXY_CLIENT='daed passwall'
 # 当 PROXY_CLIENT=openclash 时，需要设置
 CLASH_CONFIG_URL=
 # 添加额外软件包
